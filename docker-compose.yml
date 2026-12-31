@@ -1,0 +1,16 @@
+services:
+  syncboard:
+    build: .
+    image: syncboard-local:1.0001
+    container_name: syncboard
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    volumes:
+      - syncboard-data:/app/data
+    environment:
+      - TZ=Asia/Shanghai
+      - MAX_HISTORY=10
+
+volumes:
+  syncboard-data:

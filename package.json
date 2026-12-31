@@ -1,0 +1,13 @@
+{
+  "name": "syncboard",
+  "version": "1.0.0",
+  "description": "跨设备文字/图片/文件同步工具（Docker 部署）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}
